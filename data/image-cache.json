@@ -10957,5 +10957,22 @@
  "Page 4 / 7 Kingdom Hearts HD 2.8 Final Chapter Prologue": null,
  "Page 6 / 7 Shadow Of Mordor": null,
  "GTA 6": null,
- "Page 1 / 2 Little Nightmares 3": null
+ "Page 1 / 2 Little Nightmares 3": null,
+ "Drive Club": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/6/6c/Atari_Jaguar_Club_Drive_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Club Drive"
+ },
+ "PES 2012": null,
+ "Infamous": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502750/4f5d7df2404dd19bfefaedd9c5fd606ba222c4b8/header.jpg?t=1794225931",
+  "src": "steam",
+  "match": "Infamous Keepers",
+  "wide": true
+ },
+ "Mortal Kombat Xl": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/3/33/Mortal_Kombat_cover.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Mortal Kombat (1992 video game)"
+ }
 }
