@@ -7,7 +7,8 @@ const crypto = require('crypto');
 function stampAssets(dir) {
   const file = path.join(dir, 'index.html');
   let html = fs.readFileSync(file, 'utf8');
-  for (const asset of ['styles.css', 'sucursal.js', 'app.js']) {
+  for (const asset of ['styles.css', 'navidad.css', 'sucursal.js', 'app.js', 'navidad.js']) {
+    if (!fs.existsSync(path.join(dir, asset))) continue; // p. ej. navidad.css/js ya borrados
     const v = crypto.createHash('md5').update(fs.readFileSync(path.join(dir, asset))).digest('hex').slice(0, 8);
     html = html.replace(new RegExp(`(["'])${asset.replace('.', '\\.')}(\\?v=[\\w]+)?\\1`), `$1${asset}?v=${v}$1`);
   }
