@@ -11952,5 +11952,22 @@
   "match": "Wolfenstein: Youngblood"
  },
  "Yakuza: Like a Dragon Day Ichi Edition": null,
- "World of Outlaws: Dirt Racing": null
+ "World of Outlaws: Dirt Racing": null,
+ "A Plague Tale Requiem": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182900/library_600x900.jpg",
+  "src": "steam",
+  "match": "A Plague Tale: Requiem"
+ },
+ "Alien Fireteam Elite 2": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3448650/9b3d808b5a39c572dc13ced8024e8085bd306805/header.jpg?t=1789664423",
+  "src": "steam",
+  "match": "Aliens: Fireteam Elite 2",
+  "wide": true
+ },
+ "Just Dance Decade Hits": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/aa/Just_Dance_Decades_of_Hits_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Just Dance: Decades of Hits"
+ },
+ "DRAGON BALL Sparking! ZERO LEGENDARY EDITION": null
 }
