@@ -10974,5 +10974,983 @@
   "url": "https://upload.wikimedia.org/wikipedia/en/3/33/Mortal_Kombat_cover.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "src": "wikipedia-en",
   "match": "Mortal Kombat (1992 video game)"
- }
+ },
+ "A Plague Tale: Innocence": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/library_600x900.jpg",
+  "src": "steam",
+  "match": "A Plague Tale: Innocence"
+ },
+ "FAR CRY 4": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/298110/library_600x900.jpg",
+  "src": "steam",
+  "match": "Far Cry® 4"
+ },
+ "Assassin's Creed Valhalla": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/library_600x900.jpg",
+  "src": "steam",
+  "match": "Assassin's Creed Valhalla"
+ },
+ "Adam's Venture: Origins": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400360/library_600x900.jpg",
+  "src": "steam",
+  "match": "Adam's Venture: Origins"
+ },
+ "Age of Wonders: Planetfall": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718850/library_600x900.jpg",
+  "src": "steam",
+  "match": "Age of Wonders: Planetfall"
+ },
+ "Alien: Fireteam Elite": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1549970/library_600x900.jpg",
+  "src": "steam",
+  "match": "Aliens: Fireteam Elite"
+ },
+ "Aliens: Dark Descent": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/library_600x900.jpg",
+  "src": "steam",
+  "match": "Aliens: Dark Descent"
+ },
+ "AIR MISSIONS: HIND": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/423490/header.jpg?t=1503144339",
+  "src": "steam",
+  "match": "Air Missions: HIND",
+  "wide": true
+ },
+ "Ancestors: The Humankind Odyssey": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/library_600x900.jpg",
+  "src": "steam",
+  "match": "Ancestors: The Humankind Odyssey"
+ },
+ "Assassin's Creed IV: Black Flag": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242050/library_600x900.jpg",
+  "src": "steam",
+  "match": "Assassin’s Creed® IV Black Flag™"
+ },
+ "ARCADE GAME SERIES: PAC-MAN": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394160/header.jpg?t=1654679168",
+  "src": "steam",
+  "match": "ARCADE GAME SERIES: PAC-MAN",
+  "wide": true
+ },
+ "ARK: Survival Evolved": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346110/library_600x900.jpg",
+  "src": "steam",
+  "match": "ARK: Survival Evolved"
+ },
+ "Ark Survival: Survivor Edition": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/library_600x900.jpg",
+  "src": "steam",
+  "match": "ARK: Survival Ascended",
+  "loose": true
+ },
+ "Assassin's Creed: Origins": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/library_600x900.jpg",
+  "src": "steam",
+  "match": "Assassin's Creed® Origins"
+ },
+ "Assassin's Creed: Freedom Cry": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/277590/header.jpg?t=1747656414",
+  "src": "steam",
+  "match": "Assassin's Creed Freedom Cry",
+  "wide": true
+ },
+ "Baja: Edge Of Control": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/623090/library_600x900.jpg",
+  "src": "steam",
+  "match": "BAJA: Edge of Control HD"
+ },
+ "Atari 50: The Celebration": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1919470/library_600x900.jpg",
+  "src": "steam",
+  "match": "Atari 50: The Anniversary Celebration"
+ },
+ "Batman: The Telltale Series": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498240/library_600x900.jpg",
+  "src": "steam",
+  "match": "Batman - The Telltale Series"
+ },
+ "Beach Buggy 2: Island Adventure": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1230800/library_600x900.jpg",
+  "src": "steam",
+  "match": "Beach Buggy Racing 2: Island Adventure"
+ },
+ "Assassin's Creed: Chronicles - Trilogy Pack (Russia": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/library_600x900.jpg",
+  "src": "steam",
+  "match": "Assassin’s Creed Shadows",
+  "loose": true
+ },
+ "Beyond: Two souls": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960990/library_600x900.jpg",
+  "src": "steam",
+  "match": "Beyond: Two Souls"
+ },
+ "BioShock Infinite: The": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/a3/Official_cover_art_for_Bioshock_Infinite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "BioShock Infinite"
+ },
+ "BioShock: The Collection": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/BioShock-_The_Collection.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "BioShock: The Collection"
+ },
+ "Bloodborne: The Old Hunters Dlc": null,
+ "Borderlands: The Handsome Collection": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/d/d8/Borderlands_THC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Borderlands: The Handsome Collection"
+ },
+ "Bob Esponja: Battle For Bikini Bottom": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/library_600x900.jpg",
+  "src": "steam",
+  "match": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
+  "loose": true
+ },
+ "Bob Esponja: The Cosmic Shake": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282150/library_600x900.jpg",
+  "src": "steam",
+  "match": "SpongeBob SquarePants: The Cosmic Shake",
+  "loose": true
+ },
+ "Bob Esponja: The Patrick Star Game": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322380/library_600x900.jpg",
+  "src": "steam",
+  "match": "SpongeBob SquarePants™: The Patrick Star Game",
+  "loose": true
+ },
+ "Bubsy: The Woolies Strike Back": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627910/library_600x900.jpg",
+  "src": "steam",
+  "match": "Bubsy: The Woolies Strike Back"
+ },
+ "Brothers: A Tale of Two Sons": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225080/library_600x900.jpg",
+  "src": "steam",
+  "match": "Brothers - A Tale of Two Sons"
+ },
+ "Call of Duty: Advanced Warfare": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209650/library_600x900.jpg",
+  "src": "steam",
+  "match": "Call of Duty®: Advanced Warfare - Gold Edition"
+ },
+ "Call of Duty: Black Ops III - Zombies Chronicles": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/b1/Black_Ops_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Call of Duty: Black Ops III"
+ },
+ "Call of Duty: Ghosts": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209160/library_600x900.jpg",
+  "src": "steam",
+  "match": "Call of Duty®: Ghosts"
+ },
+ "Call of Duty: Infinite Warfare": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292730/library_600x900.jpg",
+  "src": "steam",
+  "match": "Call of Duty®: Infinite Warfare"
+ },
+ "Call of Duty: Modern Warfare": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/library_600x900.jpg",
+  "src": "steam",
+  "match": "Call of Duty®: Modern Warfare®"
+ },
+ "Call of Duty: Modern Warfare Remastered": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393080/header.jpg?t=1780963789",
+  "src": "steam",
+  "match": "Call of Duty®: Modern Warfare® Remastered (2017)",
+  "wide": true
+ },
+ "Call of Duty: WWII": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/476600/library_600x900.jpg",
+  "src": "steam",
+  "match": "Call of Duty®: WWII"
+ },
+ "Call of Duty: Black Ops 6": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4384550/836828b783fc1208664d6c3f9fe88e9abf060813/header.jpg?t=1783699904",
+  "src": "steam",
+  "match": "Call of Duty®: Black Ops 6",
+  "wide": true
+ },
+ "Call of Duty: Black Ops 7": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3606480/d7041a15f572f7702d5f4bc97e498cd3e1cc62e2/header.jpg?t=1789747703",
+  "src": "steam",
+  "match": "Call of Duty®: Black Ops 7",
+  "wide": true
+ },
+ "Bus Simulator Driver 2024 : City Zone": null,
+ "Call of Duty: Black Ops IIII": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/library_600x900.jpg",
+  "src": "steam",
+  "match": "Call of Duty®",
+  "loose": true
+ },
+ "Cars 3: Driven to Win": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Cars_3_Driven_to_Win.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Cars 3: Driven to Win"
+ },
+ "Call of Duty: Modern Warfare 2 - Campaign Remastered": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/5/52/Call_of_Duty_Modern_Warfare_2_%282009%29_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Call of Duty: Modern Warfare 2"
+ },
+ "Cartoon Network: Battle Crashers": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/CartoonNetworkBattleCrashers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Cartoon Network: Battle Crashers"
+ },
+ "Citadel: Forged With Fire": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/487120/library_600x900.jpg",
+  "src": "steam",
+  "match": "Citadel: Forged with Fire"
+ },
+ "Cobra Kai 2: Dojos Rising": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681870/library_600x900.jpg",
+  "src": "steam",
+  "match": "Cobra Kai 2: Dojos Rising"
+ },
+ "Contra: Rogue Corps": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1020540/library_600x900.jpg",
+  "src": "steam",
+  "match": "CONTRA: ROGUE CORPS"
+ },
+ "Dark Souls II: Scholar of the First Sin": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/library_600x900.jpg",
+  "src": "steam",
+  "match": "DARK SOULS™ II: Scholar of the First Sin"
+ },
+ "Dark Souls: Remastered": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/library_600x900.jpg",
+  "src": "steam",
+  "match": "DARK SOULS™: REMASTERED"
+ },
+ "Darksiders: Genesis": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/library_600x900.jpg",
+  "src": "steam",
+  "match": "Darksiders Genesis"
+ },
+ "Darksiders II: Deathnitive Edition": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388410/library_600x900.jpg",
+  "src": "steam",
+  "match": "Darksiders II Deathinitive Edition",
+  "loose": true
+ },
+ "Darksiders: Fury's Collection - War and Death": null,
+ "Darksiders: Warmastered Edition": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/462780/library_600x900.jpg",
+  "src": "steam",
+  "match": "Darksiders Warmastered Edition"
+ },
+ "DCL: The Game": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/964570/library_600x900.jpg",
+  "src": "steam",
+  "match": "DCL - The Game"
+ },
+ "Daymare: 1998": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/842100/library_600x900.jpg",
+  "src": "steam",
+  "match": "Daymare: 1998"
+ },
+ "DC's Justice League: Cosmic Chaos": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/bb/Justice_League_Cosmic_Chaos_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Justice League: Cosmic Chaos"
+ },
+ "Dead Rising 2: Off The Record": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/45770/library_600x900.jpg",
+  "src": "steam",
+  "match": "Dead Rising 2: Off the Record"
+ },
+ "Destiny 2: The Final Shape": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2336880/84b3f8ff591b08bb4d0621c805922a4cf322d74a/header.jpg?t=1765904452",
+  "src": "steam",
+  "match": "Destiny 2: The Final Shape",
+  "wide": true
+ },
+ "Dead Nation: Apocalypse Edition": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/b0/Dead_Nation_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Dead Nation"
+ },
+ "Deus Ex: Mankind Divided": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337000/library_600x900.jpg",
+  "src": "steam",
+  "match": "Deus Ex: Mankind Divided"
+ },
+ "Dead Rising 4: Frank's Big Package": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/543460/library_600x900.jpg",
+  "src": "steam",
+  "match": "Dead Rising 4",
+  "loose": true
+ },
+ "Car X: Drift Racing Online": null,
+ "Destiny: The Collection": null,
+ "Diablo IV: Lord of Hatred": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3958690/ed42807ae3e567f2795a880184c77832d6e332e3/header.jpg?t=1778192480",
+  "src": "steam",
+  "match": "Diablo® IV: Lord of Hatred™",
+  "wide": true
+ },
+ "Devil May Cry: Definitive Edition": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/631510/library_600x900.jpg",
+  "src": "steam",
+  "match": "Devil May Cry HD Collection",
+  "loose": true
+ },
+ "Dishonored: Death of the Outsider": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/614570/library_600x900.jpg",
+  "src": "steam",
+  "match": "Dishonored®: Death of the Outsider™"
+ },
+ "Disney Epic Mickey: Rebrushed": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1522160/library_600x900.jpg",
+  "src": "steam",
+  "match": "Disney Epic Mickey: Rebrushed"
+ },
+ "Dragon Age: Inquisition": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222690/library_600x900.jpg",
+  "src": "steam",
+  "match": "Dragon Age™ Inquisition"
+ },
+ "Diablo III: Eternal Collection": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/8/80/Diablo_III_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Diablo III",
+  "loose": true
+ },
+ "Dishonored: Collection": null,
+ "Dishonored: Definitive Edition": null,
+ "Dragon Ball Z": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851850/library_600x900.jpg",
+  "src": "steam",
+  "match": "DRAGON BALL Z: KAKAROT"
+ },
+ "Dragon Ball Z: Kakarot": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851850/library_600x900.jpg",
+  "src": "steam",
+  "match": "DRAGON BALL Z: KAKAROT"
+ },
+ "Dragon's Dogma: Dark Arisen": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900.jpg",
+  "src": "steam",
+  "match": "Dragon's Dogma: Dark Arisen"
+ },
+ "Dragon Quest Heroes: The World Tree's Woe and the Blight Below": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/ad/Dragon_Quest_Heroes_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below"
+ },
+ "DreamWorks Dragons: Dawn of New Riders": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/896960/library_600x900.jpg",
+  "src": "steam",
+  "match": "DreamWorks Dragons: Dawn of New Riders"
+ },
+ "DreamWorks Dragons: Legends of The Nine Realms": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721440/library_600x900.jpg",
+  "src": "steam",
+  "match": "DreamWorks Dragons: Legends of The Nine Realms"
+ },
+ "Duke Nukem 3D: 20th World Tour": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/434050/library_600x900.jpg",
+  "src": "steam",
+  "match": "Duke Nukem 3D: 20th Anniversary World Tour"
+ },
+ "Dragon Ball Z - Xenoverse 2": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851850/library_600x900.jpg",
+  "src": "steam",
+  "match": "DRAGON BALL Z: KAKAROT",
+  "loose": true
+ },
+ "Dynasty Warriors 8: Xtreme Legends": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/278080/library_600x900.jpg",
+  "src": "steam",
+  "match": "DYNASTY WARRIORS 8: Xtreme Legends Complete Edition"
+ },
+ "Dynasty Warriors 8: Empires": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322520/header.jpg?t=1790733308",
+  "src": "steam",
+  "match": "DYNASTY WARRIORS 8 Empires",
+  "wide": true
+ },
+ "Dying Light: The Following Enchanced Edition": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/library_600x900.jpg",
+  "src": "steam",
+  "match": "Dying Light",
+  "loose": true
+ },
+ "Eiyuden Chronicle: Hundred Heroes": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658280/library_600x900.jpg",
+  "src": "steam",
+  "match": "Eiyuden Chronicle: Hundred Heroes"
+ },
+ "Expeditions: A MudRunner Game": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477340/library_600x900.jpg",
+  "src": "steam",
+  "match": "Expeditions: A MudRunner Game"
+ },
+ "Fist of the North Star: Lost Paradise": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/Fist_of_the_North_Star_Lost_Paradise_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Fist of the North Star: Lost Paradise"
+ },
+ "Final Fantasy XIV: SHADOWBRINGERS": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3372290/header.jpg?t=1740457427",
+  "src": "steam",
+  "match": "SHADOWBRINGERS: FINAL FANTASY XIV Original Soundtrack",
+  "wide": true
+ },
+ "Five Nights at Freddy's: Help Wanted": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/732690/library_600x900.jpg",
+  "src": "steam",
+  "match": "FIVE NIGHTS AT FREDDY'S: HELP WANTED"
+ },
+ "Five Nights at Freddy's: Into the Pit": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638370/library_600x900.jpg",
+  "src": "steam",
+  "match": "Five Nights at Freddy's: Into the Pit"
+ },
+ "Flatout 4: Total Insanity": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/402130/library_600x900.jpg",
+  "src": "steam",
+  "match": "FlatOut 4: Total Insanity"
+ },
+ "Friday the 13th: The Game": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/af/Friday_the_13th_The_Game_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Friday the 13th: The Game"
+ },
+ "GOD EATER 2: RAGE BURST": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438490/header.jpg?t=1781646071",
+  "src": "steam",
+  "match": "GOD EATER 2 Rage Burst",
+  "wide": true
+ },
+ "GOD EATER: RESURRECTION": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/9/9a/God_Eater_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "God Eater (video game)"
+ },
+ "Guilty Gear: Strive": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/library_600x900.jpg",
+  "src": "steam",
+  "match": "GUILTY GEAR -STRIVE-"
+ },
+ "Granblue Fantasy Versus: Rising": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2157560/library_600x900.jpg",
+  "src": "steam",
+  "match": "Granblue Fantasy Versus: Rising"
+ },
+ "Hellblade: Senua's Sacrifice": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/414340/library_600x900.jpg",
+  "src": "steam",
+  "match": "Hellblade: Senua's Sacrifice"
+ },
+ "Hello Neighbor: Search and Rescue": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2206320/library_600x900.jpg",
+  "src": "steam",
+  "match": "Hello Neighbor VR: Search and Rescue"
+ },
+ "Hollow Knight: Silksong": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/library_600x900.jpg",
+  "src": "steam",
+  "match": "Hollow Knight: Silksong"
+ },
+ "Homefront: The Revolution": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223100/library_600x900.jpg",
+  "src": "steam",
+  "match": "Homefront®: The Revolution"
+ },
+ "Hot Wheels Monster Trucks: Stunt Mayhem": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2468400/library_600x900.jpg",
+  "src": "steam",
+  "match": "Hot Wheels Monster Trucks: Stunt Mayhem™"
+ },
+ "Hotel Transylvania 3: Monsters Overboard": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/757600/library_600x900.jpg",
+  "src": "steam",
+  "match": "Hotel Transylvania 3: Monsters Overboard"
+ },
+ "ICE AGE: SCRAT'S NUTTY ADVENTURE": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/751060/library_600x900.jpg",
+  "src": "steam",
+  "match": "Ice Age Scrat's Nutty Adventure"
+ },
+ "Heavy Fire: Red Shadow": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305980/library_600x900.jpg",
+  "src": "steam",
+  "match": "Heavy Fire: Afghanistan",
+  "loose": true
+ },
+ "Hora de Aventuras: Piratas del Enchiridion": null,
+ "Hunt: Showdown": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/a5/Hunt_Showdown_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Hunt: Showdown"
+ },
+ "Immortal: Unchained": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/369440/library_600x900.jpg",
+  "src": "steam",
+  "match": "Immortal: Unchained"
+ },
+ "Infamous: First Light": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/15/Infamous_First_Light_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Infamous First Light"
+ },
+ "Infamous: Second Son": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/3/34/Infamous_second_son_boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Infamous Second Son"
+ },
+ "Infinity Strash: DRAGON QUEST The Adventure of Dai": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1895810/library_600x900.jpg",
+  "src": "steam",
+  "match": "Infinity Strash: DRAGON QUEST The Adventure of Dai"
+ },
+ "JoJo's Bizarre Adventure: All-Star Battle": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372110/library_600x900.jpg",
+  "src": "steam",
+  "match": "JoJo's Bizarre Adventure: All-Star Battle R"
+ },
+ "Jumanji: The Game": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/896950/library_600x900.jpg",
+  "src": "steam",
+  "match": "JUMANJI: The Video Game"
+ },
+ "Kingdom Come: Deliverance": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379430/library_600x900.jpg",
+  "src": "steam",
+  "match": "Kingdom Come: Deliverance"
+ },
+ "Immortal Legacy: The Jade Cipher Console Edition": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217220/library_600x900.jpg",
+  "src": "steam",
+  "match": "Immortal Legacy: The Jade Cipher",
+  "loose": true
+ },
+ "Killzone Shadow Fall: Intercept": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Killzone_Shadow_Fall_Box.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Killzone Shadow Fall"
+ },
+ "Just Cause 3: XXL Edition": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225540/library_600x900.jpg",
+  "src": "steam",
+  "match": "Just Cause™ 3",
+  "loose": true
+ },
+ "Liberated: Enhanced Edition": null,
+ "LEGO Star Wars II: The Original Trilogy": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/7/79/Lego_star_wars_II-box_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Lego Star Wars II: The Original Trilogy"
+ },
+ "Las Tortugas Ninja: El destino de Splinter": null,
+ "Like a Dragon Gaiden: The Man Who Erased His Name": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2375550/library_600x900.jpg",
+  "src": "steam",
+  "match": "Like a Dragon Gaiden: The Man Who Erased His Name"
+ },
+ "Like a Dragon: Ishin!": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805480/library_600x900.jpg",
+  "src": "steam",
+  "match": "Like a Dragon: Ishin!"
+ },
+ "Like a Dragon: Infinite Wealth": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/library_600x900.jpg",
+  "src": "steam",
+  "match": "Like a Dragon: Infinite Wealth"
+ },
+ "Looney Tunes: Wacky World of Sports": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2330430/library_600x900.jpg",
+  "src": "steam",
+  "match": "Looney Tunes: Wacky World of Sports"
+ },
+ "Mafia III: Definitive Edition": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/library_600x900.jpg",
+  "src": "steam",
+  "match": "Mafia III: Definitive Edition"
+ },
+ "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2634890/library_600x900.jpg",
+  "src": "steam",
+  "match": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics"
+ },
+ "Metal Gear Solid V: The Phantom Pain": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287700/library_600x900.jpg",
+  "src": "steam",
+  "match": "METAL GEAR SOLID V: THE PHANTOM PAIN"
+ },
+ "Metal Gear Solid V: Ground Zeroes": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311340/header.jpg?t=1718869217",
+  "src": "steam",
+  "match": "METAL GEAR SOLID V: GROUND ZEROES",
+  "wide": true
+ },
+ "Metro 2033: Redux": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286690/library_600x900.jpg",
+  "src": "steam",
+  "match": "METRO 2033 Redux"
+ },
+ "Metro: Last Light Redux": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287390/library_600x900.jpg",
+  "src": "steam",
+  "match": "METRO Last Light Redux"
+ },
+ "Los Pitufos 2: El prisionero de la Piedra Verde": null,
+ "Mega Man X: Legacy Collection 1+2": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/743890/library_600x900.jpg",
+  "src": "steam",
+  "match": "Mega Man X Legacy Collection",
+  "loose": true
+ },
+ "Monster Hunter Stories 2: Wings of Ruin": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1277400/library_600x900.jpg",
+  "src": "steam",
+  "match": "Monster Hunter Stories 2: Wings of Ruin"
+ },
+ "Monster Hunter World: Iceborne": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118010/header.jpg?t=1727684185",
+  "src": "steam",
+  "match": "Monster Hunter World: Iceborne",
+  "wide": true
+ },
+ "Monster Hunter: World": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/library_600x900.jpg",
+  "src": "steam",
+  "match": "Monster Hunter: World"
+ },
+ "Mutant Year Zero: Road to Eden": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760060/library_600x900.jpg",
+  "src": "steam",
+  "match": "Mutant Year Zero: Road to Eden"
+ },
+ "Mortal Kombat: Legacy Kollection": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3454980/24fece3b770962ade1a94dfb3f134befe97469b9/header.jpg?t=1782336113",
+  "src": "steam",
+  "match": "Mortal Kombat: Legacy Kollection",
+  "wide": true
+ },
+ "My Universe: Interior Designer": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591900/library_600x900.jpg",
+  "src": "steam",
+  "match": "My Universe - Interior Designer"
+ },
+ "METAL GEAR SOLID: MASTER COLLECTION Vol.1": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393360/header.jpg?t=1690416430",
+  "src": "steam",
+  "match": "Metal Gear Solid Legacy",
+  "wide": true,
+  "loose": true
+ },
+ "Micro Machines: World Series": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/d/db/MicroMachinesCover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Micro Machines (video game)",
+  "loose": true
+ },
+ "My Universe: Puppies and Kittens": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674840/library_600x900.jpg",
+  "src": "steam",
+  "match": "My Universe - Puppies & Kittens"
+ },
+ "Ni No Kuni II: Revenant Kingdom": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/589360/library_600x900.jpg",
+  "src": "steam",
+  "match": "Ni no Kuni™ II: Revenant Kingdom"
+ },
+ "Narcos: Rise of the Cartels": null,
+ "Naruto Shippuden: Ninja Storm 4 - Road to Boruto": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/26/NarutoShippuden3DTheNewEra.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Naruto Shippūden 3D: The New Era",
+  "loose": true
+ },
+ "Naruto Shippuden: Ninja Storm Trilogy": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/26/NarutoShippuden3DTheNewEra.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Naruto Shippūden 3D: The New Era",
+  "loose": true
+ },
+ "One Piece: Burning Blood": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425220/header.jpg?t=1701310074",
+  "src": "steam",
+  "match": "One Piece Burning Blood",
+  "wide": true
+ },
+ "Nickelodeon Kart Racers 3: Slime Speedway Turbo Edition": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620040/library_600x900.jpg",
+  "src": "steam",
+  "match": "Nickelodeon Kart Racers 3: Slime Speedway",
+  "loose": true
+ },
+ "One Piece: Pirate Warriors 3": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/331600/header.jpg?t=1701307253",
+  "src": "steam",
+  "match": "One Piece Pirate Warriors 3",
+  "wide": true
+ },
+ "One Piece: World Seeker": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/755500/library_600x900.jpg",
+  "src": "steam",
+  "match": "ONE PIECE World Seeker"
+ },
+ "ONE PUNCH MAN: A HERO NOBODY KNOWS": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/991560/library_600x900.jpg",
+  "src": "steam",
+  "match": "ONE PUNCH MAN: A HERO NOBODY KNOWS"
+ },
+ "One Piece: Unlimited World Red": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/571720/header.jpg?t=1701324600",
+  "src": "steam",
+  "match": "One Piece: Unlimited World Red - Deluxe Edition",
+  "wide": true
+ },
+ "Overcooked: All you Can Eat": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/library_600x900.jpg",
+  "src": "steam",
+  "match": "Overcooked! All You Can Eat"
+ },
+ "OVERCOOKED: GOURMET EDITION": null,
+ "PAW Patrol: Grand Prix": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1770490/library_600x900.jpg",
+  "src": "steam",
+  "match": "PAW Patrol: Grand Prix"
+ },
+ "Paw Patrol: On A Roll": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758730/library_600x900.jpg",
+  "src": "steam",
+  "match": "Paw Patrol: On A Roll!"
+ },
+ "Poppy Playtime: Chapter 2": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817490/75295520695693d23ee6b214aae832b90d19b503/header.jpg?t=1789515302",
+  "src": "steam",
+  "match": "Poppy Playtime - Chapter 2",
+  "wide": true
+ },
+ "Poppy Playtime: Chapter 3": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2555190/header.jpg?t=1789515265",
+  "src": "steam",
+  "match": "Poppy Playtime - Chapter 3",
+  "wide": true
+ },
+ "Power Rangers: Battle For The Grid": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110100/library_600x900.jpg",
+  "src": "steam",
+  "match": "Power Rangers: Battle for the Grid"
+ },
+ "Primal Carnage: Extinction": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/321360/library_600x900.jpg",
+  "src": "steam",
+  "match": "Primal Carnage: Extinction"
+ },
+ "PAC-MAN Mega Tunnel Battle: Chomp Champs": null,
+ "Paranormal Activity: The Lost Soul": null,
+ "PEAKY BLINDERS: MASTERMIND": null,
+ "Remnant Pack: From the Ashes - Swamps of Corsus": null,
+ "Sack Boy: A Big Adventure": null,
+ "Saint Seiya: Soldiers' Soul": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/b6/Saint_Seiya_The_Hades_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Saint Seiya: The Hades",
+  "loose": true
+ },
+ "Saints Row: The Third Remastered": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978300/library_600x900.jpg",
+  "src": "steam",
+  "match": "Saints Row®: The Third™ Remastered"
+ },
+ "Saints Row IV: Re-Elected and Gat out of Hell": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206420/library_600x900.jpg",
+  "src": "steam",
+  "match": "Saints Row IV: Re-Elected",
+  "loose": true
+ },
+ "Sekiro: Shadows Die Twice": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/library_600x900.jpg",
+  "src": "steam",
+  "match": "Sekiro™: Shadows Die Twice - GOTY Edition"
+ },
+ "SAMURAI JACK: BATTLE THROUGH TIME": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/d/d5/Samurai_Jack_-_Battle_Through_Time_%28Game_cover_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Samurai Jack: Battle Through Time"
+ },
+ "Sherlock Holmes : The Devil's Daughter": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/a5/Sherlock_Holmes_The_Devils_Daughter_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Sherlock Holmes: The Devil's Daughter"
+ },
+ "Slender: The Arrival": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252330/library_600x900.jpg",
+  "src": "steam",
+  "match": "Slender: The Arrival"
+ },
+ "Sniper Elite: Resistance": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169200/library_600x900.jpg",
+  "src": "steam",
+  "match": "Sniper Elite: Resistance"
+ },
+ "Sonic Racing: CrossWorlds": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/library_600x900.jpg",
+  "src": "steam",
+  "match": "Sonic Racing: CrossWorlds"
+ },
+ "REMNANT : FROM THE ASHES": null,
+ "STAR WARS Jedi: Survivor": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774580/library_600x900.jpg",
+  "src": "steam",
+  "match": "STAR WARS Jedi: Survivor™"
+ },
+ "STAR WARS Jedi Knight II: Jedi Outcast": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6030/header.jpg?t=1741814017",
+  "src": "steam",
+  "match": "STAR WARS™ Jedi Knight II - Jedi Outcast™",
+  "wide": true
+ },
+ "Sword Art Online: Fatal Bullet": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/626690/library_600x900.jpg",
+  "src": "steam",
+  "match": "Sword Art Online: Fatal Bullet"
+ },
+ "Street Fighter V: Champion Edition": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1403540/header.jpg?t=1601481633",
+  "src": "steam",
+  "match": "Street Fighter V: Champion Edition Original Soundtrack",
+  "wide": true
+ },
+ "Teenage Mutant Ninja Turtles: Mutants Unleashed": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2460130/library_600x900.jpg",
+  "src": "steam",
+  "match": "Teenage Mutant Ninja Turtles: Mutants Unleashed"
+ },
+ "Terminator 2D: NO FATE": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1718460/library_600x900.jpg",
+  "src": "steam",
+  "match": "Terminator 2D: NO FATE"
+ },
+ "Star Trek: Bridge Crew": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/9900/library_600x900.jpg",
+  "src": "steam",
+  "match": "Star Trek Online",
+  "loose": true
+ },
+ "Street Fighter: 30th Aniversary Collection": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/6/6c/Street_Fighter_game_flyer.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Street Fighter (video game)",
+  "loose": true
+ },
+ "The Dark Pictures Anthology: Man Of Medan": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939850/library_600x900.jpg",
+  "src": "steam",
+  "match": "The Dark Pictures Anthology: Man of Medan"
+ },
+ "Terminator: Ressistance": null,
+ "The Elder Scrolls V: Skyrim": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/library_600x900.jpg",
+  "src": "steam",
+  "match": "The Elder Scrolls V: Skyrim Special Edition"
+ },
+ "The Last of Us: Left Behind Stand Alone": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/e/ed/The_Last_of_Us_Left_Behind_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "The Last of Us: Left Behind"
+ },
+ "The Adams Family: Mansion Mayhem": null,
+ "The Elder Scrolls Online: Blackwood Collectors": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306130/library_600x900.jpg",
+  "src": "steam",
+  "match": "The Elder Scrolls® Online",
+  "loose": true
+ },
+ "The Lord of the Rings: Gollum": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1265780/library_600x900.jpg",
+  "src": "steam",
+  "match": "The Lord of the Rings: Gollum™"
+ },
+ "The Order: 1886": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/00/The_Order_1886_Cover_Art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "The Order: 1886"
+ },
+ "The Witcher 3: Wild Hunt": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg",
+  "src": "steam",
+  "match": "The Witcher 3: Wild Hunt — Remastered"
+ },
+ "Tom Clancy's Ghost Recon: Breakpoint": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231380/library_600x900.jpg",
+  "src": "steam",
+  "match": "Tom Clancy's Ghost Recon® Breakpoint"
+ },
+ "Tom Clancy's Ghost Recon: Wildlands": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460930/library_600x900.jpg",
+  "src": "steam",
+  "match": "Tom Clancy's Ghost Recon® Wildlands"
+ },
+ "Tomb Raider: Legend": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/library_600x900.jpg",
+  "src": "steam",
+  "match": "Tomb Raider: Legend"
+ },
+ "The War Of Mine: Final Cut": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/c/c1/This_War_of_Mine_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "This War of Mine",
+  "loose": true
+ },
+ "Twisted Metal: Black": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/9/9e/Twisted_Metal_Black.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Twisted Metal: Black"
+ },
+ "Uncharted: The Lost Legacy": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/8/85/Uncharted_The_Lost_Legacy_box_artwork_%28fair_use%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Uncharted: The Lost Legacy"
+ },
+ "Uncharted 4: A Thief's End": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/1a/Uncharted_4_box_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Uncharted 4: A Thief's End"
+ },
+ "Vampire: The Masquerade": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2600/library_600x900.jpg",
+  "src": "steam",
+  "match": "Vampire: The Masquerade - Bloodlines"
+ },
+ "Uncharted: The Nathan Drake Collection": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Nathan_Drake_Collection_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Uncharted: The Nathan Drake Collection"
+ },
+ "Warface: Breakout": null,
+ "Wo Long: Fallen Dynasty": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448440/library_600x900.jpg",
+  "src": "steam",
+  "match": "Wo Long: Fallen Dynasty"
+ },
+ "Wolfenstein II: The New Colossus": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/library_600x900.jpg",
+  "src": "steam",
+  "match": "Wolfenstein II: The New Colossus"
+ },
+ "Wolfenstein: The New Order": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/201810/library_600x900.jpg",
+  "src": "steam",
+  "match": "Wolfenstein: The New Order"
+ },
+ "Wolfenstein: The Old Blood": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/350080/library_600x900.jpg",
+  "src": "steam",
+  "match": "Wolfenstein: The Old Blood"
+ },
+ "Wolfenstein: Youngblood": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056960/library_600x900.jpg",
+  "src": "steam",
+  "match": "Wolfenstein: Youngblood"
+ },
+ "Yakuza: Like a Dragon Day Ichi Edition": null,
+ "World of Outlaws: Dirt Racing": null
 }
