@@ -11971,5 +11971,28 @@
  },
  "DRAGON BALL Sparking! ZERO LEGENDARY EDITION": null,
  "Assassin's Creed Mythology pack Origins / Odyseey / Valhalla": null,
- "FAR CRY 3 / 4 / 5 / 6": null
+ "FAR CRY 3 / 4 / 5 / 6": null,
+ "Final Fantasy": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173770/library_600x900.jpg",
+  "src": "steam",
+  "match": "FINAL FANTASY"
+ },
+ "Mario Kart 8": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/b5/MarioKart8Boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Mario Kart 8"
+ },
+ "Luigi Mansion Nsw": null,
+ "The Legend Of Zelda: Ocarina Of Time (foil) NSW2": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/41/Legend_of_zelda_cover_%28with_cartridge%29_gold.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "The Legend of Zelda (video game)",
+  "loose": true
+ },
+ "Joystick": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2956610/header.jpg?t=1725009232",
+  "src": "steam",
+  "match": "Sclash - Joystick",
+  "wide": true
+ }
 }
