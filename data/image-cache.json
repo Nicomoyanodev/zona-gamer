@@ -11994,5 +11994,60 @@
   "src": "steam",
   "match": "Sclash - Joystick",
   "wide": true
+ },
+ "Castlevania Lords of Shadow 2": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239250/header.jpg?t=1737506536",
+  "src": "steam",
+  "match": "Castlevania: Lords of Shadow 2",
+  "wide": true
+ },
+ "Angry Bird Trilogy": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/18/Angry_Birds_Trilogy_3DS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Angry Birds Trilogy"
+ },
+ "Ben 10 Omniverse 2": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Ben10omiverse2gameart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Ben 10: Omniverse 2"
+ },
+ "Another world 20 Th Aniversary": null,
+ "Dragon Crown": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/c/cd/Dragons_Crown.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Dragon's Crown"
+ },
+ "Fast & Furius Showdown": null,
+ "Doodle Devil & Alien Shooter": null,
+ "Game of thrones Atlus": null,
+ "KUNG FU PANDA": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/9/99/Kung_Fu_Panda_Game_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Kung Fu Panda (video game)"
+ },
+ "The House of the Dead": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1694600/library_600x900.jpg",
+  "src": "steam",
+  "match": "THE HOUSE OF THE DEAD: Remake"
+ },
+ "NARUTO SHIPPUDEN Ninja STORM Revolution Definitive": null,
+ "LEGO Combo Platinum": null,
+ "COMBO CRASH BANDICOOT": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Crash_bandicoot_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Crash Bandicoot"
+ },
+ "Combo FIFA 15": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/23/FIFA_15_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "FIFA 15",
+  "loose": true
+ },
+ "Combo PES 2018": null,
+ "Combo Fifa 15 - Pes 15": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/23/FIFA_15_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "FIFA 15",
+  "loose": true
  }
 }
