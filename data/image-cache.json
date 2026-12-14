@@ -12146,5 +12146,44 @@
   "src": "wikipedia-en",
   "match": "Tony Hawk's Pro Skater 5"
  },
- "Unravel Yarny 1": null
+ "Unravel Yarny 1": null,
+ "Capcom Arcade Stadium 2": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1842974/header.jpg?t=1658448525",
+  "src": "steam",
+  "match": "Capcom Arcade 2nd Stadium: Street Fighter Alpha 2",
+  "wide": true
+ },
+ "Berserk and the Band of the Hawk": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/502280/header.jpg?t=1760594951",
+  "src": "steam",
+  "match": "BERSERK and the Band of the Hawk",
+  "wide": true
+ },
+ "Accel World VS Sword Art Online": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607880/header.jpg?t=1750782333",
+  "src": "steam",
+  "match": "Accel World VS. Sword Art Online Deluxe Edition",
+  "wide": true
+ },
+ "Combo Capcom Arcade Stadium": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1515950/library_600x900.jpg",
+  "src": "steam",
+  "match": "Capcom Arcade Stadium",
+  "loose": true
+ },
+ "LEGO Marvel Collection S H, S H 2 y Avengers": null,
+ "Naruto To Boruto: Shinobi Striker": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633230/library_600x900.jpg",
+  "src": "steam",
+  "match": "NARUTO TO BORUTO: SHINOBI STRIKER"
+ },
+ "Mega Man 30th": null,
+ "LEGO Combo DC S Villanos, Batman 3, Movie, Movie 2": null,
+ "SAMURAI SHODOWN NEOGEO COLLECTION": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/999660/library_600x900.jpg",
+  "src": "steam",
+  "match": "SAMURAI SHODOWN NEOGEO COLLECTION"
+ },
+ "Star Wars Silver Squadrons, Battelfron ult, Battlef 2": null,
+ "tomb rai": null
 }
