@@ -12049,5 +12049,41 @@
   "src": "wikipedia-en",
   "match": "FIFA 15",
   "loose": true
- }
+ },
+ "Blasphemous": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/library_600x900.jpg",
+  "src": "steam",
+  "match": "Blasphemous"
+ },
+ "Firewatch": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/library_600x900.jpg",
+  "src": "steam",
+  "match": "Firewatch"
+ },
+ "Blasphemous 2": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/library_600x900.jpg",
+  "src": "steam",
+  "match": "Blasphemous 2"
+ },
+ "GOD EATER 3": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/899440/library_600x900.jpg",
+  "src": "steam",
+  "match": "GOD EATER 3"
+ },
+ "Move or Die": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323850/library_600x900.jpg",
+  "src": "steam",
+  "match": "Move or Die"
+ },
+ "Unravel Two": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225570/library_600x900.jpg",
+  "src": "steam",
+  "match": "Unravel Two"
+ },
+ "PAW Patrol": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1952520/library_600x900.jpg",
+  "src": "steam",
+  "match": "PAW Patrol World"
+ },
+ "MotoGP 19": null
 }
