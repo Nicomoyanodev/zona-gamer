@@ -12085,5 +12085,10 @@
   "src": "steam",
   "match": "PAW Patrol World"
  },
- "MotoGP 19": null
+ "MotoGP 19": null,
+ "SAMURAI SHODOWN": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342260/library_600x900.jpg",
+  "src": "steam",
+  "match": "SAMURAI SHODOWN"
+ }
 }
