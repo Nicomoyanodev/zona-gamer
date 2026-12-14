@@ -12207,5 +12207,11 @@
   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750920/library_600x900.jpg",
   "src": "steam",
   "match": "Shadow of the Tomb Raider: Definitive Edition"
- }
+ },
+ "SpongeBob SquarePants Battle for Bikini Bottom": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/library_600x900.jpg",
+  "src": "steam",
+  "match": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated"
+ },
+ "Castlevania Requiem Symphony of the Night & Rondo of Blood": null
 }
