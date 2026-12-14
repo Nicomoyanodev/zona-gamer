@@ -12185,5 +12185,27 @@
   "match": "SAMURAI SHODOWN NEOGEO COLLECTION"
  },
  "Star Wars Silver Squadrons, Battelfron ult, Battlef 2": null,
- "tomb rai": null
+ "tomb rai": null,
+ "Ghostbusters The Video Game Remastered": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449280/library_600x900.jpg",
+  "src": "steam",
+  "match": "Ghostbusters: The Video Game Remastered"
+ },
+ "Castlevania Collection": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2369900/library_600x900.jpg",
+  "src": "steam",
+  "match": "Castlevania Dominus Collection"
+ },
+ "JoJos Bizarre Adventure Eyes of Heaven": null,
+ "The LEGO Movie Videogame Movie 1 y 2": null,
+ "Teenage Mutant Ninja Turtles Shredders Revenge": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361510/library_600x900.jpg",
+  "src": "steam",
+  "match": "Teenage Mutant Ninja Turtles: Shredder's Revenge"
+ },
+ "Shadow of the Tomb Raider Definitive Edition": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750920/library_600x900.jpg",
+  "src": "steam",
+  "match": "Shadow of the Tomb Raider: Definitive Edition"
+ }
 }
