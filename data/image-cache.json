@@ -12090,5 +12090,61 @@
   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342260/library_600x900.jpg",
   "src": "steam",
   "match": "SAMURAI SHODOWN"
- }
+ },
+ "Carmageddon Max Damage": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505170/library_600x900.jpg",
+  "src": "steam",
+  "match": "Carmageddon: Max Damage"
+ },
+ "Midnight Fight Express": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1390410/library_600x900.jpg",
+  "src": "steam",
+  "match": "Midnight Fight Express"
+ },
+ "Battlefield Trilogia (1": null,
+ "Jak and Daxter combo": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jak_and_Daxter_logo_black.svg/500px-Jak_and_Daxter_logo_black.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "src": "wikipedia-en",
+  "match": "Jak and Daxter",
+  "loose": true
+ },
+ "My Hero Ones Justice": null,
+ "My Hero Ones Justice 2": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/09/My_Hero_One%27s_Justice_2_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "My Hero One's Justice 2"
+ },
+ "STAR WARS Battlefront II": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237950/library_600x900.jpg",
+  "src": "steam",
+  "match": "STAR WARS™ Battlefront™ II"
+ },
+ "Star Wars": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842040/library_600x900.jpg",
+  "src": "steam",
+  "match": "Star Wars Outlaws"
+ },
+ "Tetris Effect Connected": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003590/library_600x900.jpg",
+  "src": "steam",
+  "match": "Tetris® Effect: Connected"
+ },
+ "The Hong Kong Massacre": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/741510/library_600x900.jpg",
+  "src": "steam",
+  "match": "The Hong Kong Massacre"
+ },
+ "Monopoly Family Fun Pack": null,
+ "Rabbids Party of Legends": null,
+ "WONDER BOY RETURNS REMIX": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112240/library_600x900.jpg",
+  "src": "steam",
+  "match": "Wonder Boy Returns Remix"
+ },
+ "Tony Hawk’s Pro Skater 5": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/THPS5_Box_Art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Tony Hawk's Pro Skater 5"
+ },
+ "Unravel Yarny 1": null
 }
