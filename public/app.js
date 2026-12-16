@@ -49,9 +49,9 @@
   // Promos de juegos físicos (se arman con el stock del catálogo)
   const usadoPS4 = p => p.category === 'fisicos' && p.platform === 'PS4' && p.condition === 'Usado';
   const PROMOS_FIS_DEF = [
-    { id: 'pf-3x85', name: '3 juegos PS4 usados a elección', badge: '3 x $85.000', pick: 3, price: 85000, filter: usadoPS4 },
+    { id: 'pf-3x85', name: '3 juegos PS4 usados a elección', badge: '3 x $100.000', pick: 3, price: 100000, filter: usadoPS4 },
     // Solo los juegos con 3 o más unidades en stock
-    { id: 'pf-5x100', name: '5 juegos PS4 usados seleccionados', badge: '5 x $100.000', pick: 5, price: 100000, filter: p => usadoPS4(p) && p.stock >= 3 },
+    { id: 'pf-5x100', name: '5 juegos PS4 usados seleccionados', badge: '5 x $115.000', pick: 5, price: 115000, filter: p => usadoPS4(p) && p.stock >= 3 },
   ];
   let FIS_PROMOS = [];
   const promosOf = mode => (mode === 'fisico' ? FIS_PROMOS : DATA.promos);
