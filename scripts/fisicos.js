@@ -92,6 +92,10 @@ const TYPOS = [
   [/\s+NSW\b/i, ''], [/\bCall Of Duty MW ?4\b/i, 'Call of Duty Modern Warfare 4'],
   [/\bResident Evil 4 \(version Vieja\)/i, 'Resident Evil 4 HD'], [/\bSpiderman\b/i, 'Spider-Man'],
   [/\bGang Beast\b/i, 'Gang Beasts'], [/\bSid Meier S\b/i, "Sid Meier's"],
+  // Switch usados del 17/12/2026 (al nombre se le saca "Nintendo Switch")
+  [/^Sports$/i, 'Nintendo Switch Sports'], [/\bDisgaea Vos\b/i, 'Disgaea 7 Vows'],
+  [/^Super Mario Bros\.u Deluxe$/i, 'New Super Mario Bros. U Deluxe'], [/^Super Mario Kart Deluxe 8$/i, 'Mario Kart 8 Deluxe'],
+  [/^Zelda Sky ?Ward Sword HD$/i, 'The Legend of Zelda Skyward Sword HD'], [/^NBA 2K Playground$/i, 'NBA 2K Playgrounds 2'],
 ];
 
 // "GRAN TURISMO 7 NUEVO SELLADO PS4" -> "Gran Turismo 7"

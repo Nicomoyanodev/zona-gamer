@@ -12272,5 +12272,62 @@
   "url": "https://upload.wikimedia.org/wikipedia/en/4/42/Supersmashbox.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "src": "wikipedia-en",
   "match": "Super Smash Bros. (video game)"
+ },
+ "Animal Crossing": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1630290/library_600x900.jpg",
+  "src": "steam",
+  "match": "Yu Crossing Animals"
+ },
+ "Kirby Forgotten Land": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/Kirby_and_The_Forgotten_Land_Icon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Kirby and the Forgotten Land"
+ },
+ "FC 24": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/b3/EA_FC24_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "EA Sports FC 24"
+ },
+ "Cars 4": null,
+ "Pac-Man World RE-Pac": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859470/library_600x900.jpg",
+  "src": "steam",
+  "match": "PAC-MAN WORLD Re-PAC"
+ },
+ "Sports": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1301520/library_600x900.jpg",
+  "src": "steam",
+  "match": "Wrestledunk Sports"
+ },
+ "Super Mario Bros.u": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/03/New_Super_Mario_Bros._U_box_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "New Super Mario Bros. U"
+ },
+ "Super Mario Kart 8": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/b5/MarioKart8Boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Mario Kart 8"
+ },
+ "Zelda Sky Ward Sword HD": null,
+ "Disgaea 7 Vows Of The Virtueless": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2250600/library_600x900.jpg",
+  "src": "steam",
+  "match": "Disgaea 7: Vows of the Virtueless"
+ },
+ "Nintendo Switch Sports": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/29/Nintendo_Switch_Sports_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Nintendo Switch Sports"
+ },
+ "New Super Mario Bros. U": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/03/New_Super_Mario_Bros._U_box_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "New Super Mario Bros. U"
+ },
+ "The Legend of Zelda Skyward Sword HD": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/9/99/Legend_of_Zelda_Skyward_Sword_boxart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "The Legend of Zelda: Skyward Sword"
  }
 }
