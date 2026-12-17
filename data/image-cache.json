@@ -12213,5 +12213,64 @@
   "src": "steam",
   "match": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated"
  },
- "Castlevania Requiem Symphony of the Night & Rondo of Blood": null
+ "Castlevania Requiem Symphony of the Night & Rondo of Blood": null,
+ "FC 27 NSW2": null,
+ "Minecraft NSW2": null,
+ "Super Smash Bros Nsw": null,
+ "Mario Party Superstars Nsw": null,
+ "The Legend Of Zelda Breath Of The Wild": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "The Legend of Zelda: Breath of the Wild"
+ },
+ "Doom: The Dark Ages": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/library_600x900.jpg",
+  "src": "steam",
+  "match": "DOOM: The Dark Ages"
+ },
+ "Call Of Duty Black Ops 7": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3606480/d7041a15f572f7702d5f4bc97e498cd3e1cc62e2/header.jpg?t=1797359944",
+  "src": "steam",
+  "match": "Call of Duty®: Black Ops 7",
+  "wide": true
+ },
+ "Dragon Ball Sparking Zero": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/library_600x900.jpg",
+  "src": "steam",
+  "match": "DRAGON BALL: Sparking! ZERO"
+ },
+ "Call Of Duty Mw 4": null,
+ "Ao Tennis 2": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072500/library_600x900.jpg",
+  "src": "steam",
+  "match": "AO Tennis 2"
+ },
+ "Gang Beast": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3752790/b5eb7a562c7f6d6964cdc61377d94dc3b3023aac/header.jpg?t=1751035854",
+  "src": "steam",
+  "match": "Beast Gang",
+  "wide": true
+ },
+ "Sackboy La Gran Aventura": null,
+ "Resident Evil 4 (version Vieja)": null,
+ "Sid Meier's Civilization VII": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295660/library_600x900.jpg",
+  "src": "steam",
+  "match": "Sid Meier's Civilization VII"
+ },
+ "Mario Party Superstars": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/1a/Mario_Party_Superstars_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Mario Party Superstars"
+ },
+ "Resident Evil 4 HD": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/8/83/RE4_HD_Project_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Resident Evil 4 HD Project"
+ },
+ "Super Smash Bros": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/42/Supersmashbox.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Super Smash Bros. (video game)"
+ }
 }

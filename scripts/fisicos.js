@@ -88,6 +88,10 @@ const TYPOS = [
   [/\bMetal Gear Solidy\b/i, 'Metal Gear Solid V'], [/\bStrom\b/i, 'Storm'], [/\bSiarblood\b/i, 'Starblood'],
   [/\bMount Blade War ?Band\b/i, 'Mount & Blade Warband'], [/\bThe Heavy Rain Y Beyond\b/i, 'Heavy Rain & Beyond Two Souls'],
   [/\bNHL ?(\d+)/i, 'NHL $1'], [/\bMXGP ?(\d+)/i, 'MXGP $1'], [/\bTom Clancys\b/i, "Tom Clancy's"],
+  // Listados del 17/12/2026
+  [/\s+NSW\b/i, ''], [/\bCall Of Duty MW ?4\b/i, 'Call of Duty Modern Warfare 4'],
+  [/\bResident Evil 4 \(version Vieja\)/i, 'Resident Evil 4 HD'], [/\bSpiderman\b/i, 'Spider-Man'],
+  [/\bGang Beast\b/i, 'Gang Beasts'], [/\bSid Meier S\b/i, "Sid Meier's"],
 ];
 
 // "GRAN TURISMO 7 NUEVO SELLADO PS4" -> "Gran Turismo 7"
@@ -159,6 +163,9 @@ function parseLines(lines, { platform, condition, file }) {
       for (const c of row) {
         if (/producto/i.test(c.s)) cols.producto = c.x;
         else if (/stock|cant/i.test(c.s)) cols.stock = c.x;
+        // Desde el 17/12/2026 los listados traen "Alícuota" (21,00) entre Stock y Final: se ubica para
+        // que ese 21 no se tome como stock.
+        else if (/al[ií]cuota|iva/i.test(c.s)) cols.iva = c.x;
         else if (/precio|final|p\.?\s?venta|importe|valor|contado|efectivo|lista/i.test(c.s) && cols.precio == null) cols.precio = c.x;
       }
       if (cols.stock == null) cols.stock = 424;
@@ -189,6 +196,7 @@ function parseLines(lines, { platform, condition, file }) {
       const col = isNumberish(c.s) ? columnOf(c.x) : null;
       // Un "stock" de más de 500 unidades o con signo $ en realidad es un precio (columna con otro nombre)
       const looksLikePrice = /\$/.test(c.s) || (parseMoney(c.s) || 0) > 500;
+      if (col === 'iva') continue;
       if (col === 'stock' && !looksLikePrice) stock = Math.round(parseFloat(c.s.replace(/[$\s.]/g, '').replace(',', '.')));
       else if (col === 'stock' || col === 'precio') { price = parseMoney(c.s); currency = isUsd(c.s) ? 'USD' : 'ARS'; }
       else name.push(c.s);
@@ -243,6 +251,61 @@ function parseListado(lines, { platform, condition, file }) {
     });
   }
   return items;
+}
+
+// Formato de tabla del 17/12/2026 (PS4 nuevos): "Código | Stock | Producto | Final", un renglón por juego,
+// sin línea de categoría. Las columnas se ubican por el encabezado; cada número va a la columna más cercana
+// y el texto que queda es el nombre.
+function parseTabla(lines, { platform, condition, file }) {
+  const items = [];
+  let cols = null;
+  const isHeader = t => /Zona Gamer S\.A\.S|Av Duartes|Listado de Precios|Powered by|^(?:Page|P[aá]gina|P[aá]g\.?)?\s*\d+\s*\/\s*\d+$/i.test(t);
+  for (const row of lines) {
+    const text = row.map(c => c.s).join(' ');
+    if (row.some(c => /^Producto$/i.test(c.s)) && row.some(c => /^(Stock|Cant)/i.test(c.s))) {
+      cols = {};
+      for (const c of row) {
+        if (/^(stock|cant)/i.test(c.s)) cols.stock = c.x;
+        else if (/final|precio|importe/i.test(c.s)) cols.precio = c.x;
+      }
+      continue;
+    }
+    if (!cols || isHeader(text)) continue;
+    const columnOf = x => {
+      let best = null, dist = Infinity;
+      for (const [k, cx] of Object.entries(cols)) { const d = Math.abs(cx - x); if (d < dist) { dist = d; best = k; } }
+      return dist < 60 ? best : null;
+    };
+    let stock = null, price = null, currency = 'ARS';
+    const name = [];
+    for (const c of row) {
+      const col = isNumberish(c.s) ? columnOf(c.x) : null;
+      if (col === 'stock') stock = Math.round(parseFloat(c.s.replace(/[$\s.]/g, '').replace(',', '.')));
+      else if (col === 'precio') { price = parseMoney(c.s); currency = isUsd(c.s) ? 'USD' : 'ARS'; }
+      else name.push(c.s);
+    }
+    if (!(stock > 0) || !name.length) continue;
+    const raw = name.join(' ');
+    items.push({
+      raw,
+      name: cleanName(raw),
+      platform: /\b3DS\b/i.test(raw) ? '3DS' : platform,
+      condition: /OUTLET|OULET/i.test(raw) ? 'Usado' : condition,
+      stock,
+      price,
+      currency: price != null ? currency : null,
+      file,
+    });
+  }
+  return items;
+}
+
+// Un juego de otra consola de Sony cargado en el listado equivocado (el 17/12/2026, "CALL OF DUTY BLACK OPS 7 PS4"
+// vino en el PDF de PS5): manda la consola que dice el nombre.
+function sonyPlatformOf(raw, platform) {
+  if (!/^PS[345]$/.test(platform)) return platform;
+  const named = [...new Set((raw.match(/\bPS-?[345]\b/gi) || []).map(s => s.replace('-', '').toUpperCase()))];
+  return named.length === 1 && named[0] !== platform ? named[0] : platform;
 }
 
 // Los precios en dólares del PDF se pasan a pesos con el dólar blue (venta) + USD_EXTRA pesos por dólar.
@@ -303,7 +366,9 @@ async function loadFisicos({ log = true, dolar = null, folderId = FOLDER_ID, fix
       const lines = await pdfLines(await download(f.id));
       let items = parseLines(lines, { platform, condition, file: f.name });
       if (!items.length) items = parseListado(lines, { platform, condition, file: f.name });
+      if (!items.length) items = parseTabla(lines, { platform, condition, file: f.name });
       for (const it of items) {
+        it.platform = sonyPlatformOf(it.raw, it.platform);
         if (it.currency === 'USD') { it.priceUsd = it.price; it.price = usdToArs(it.price, needDolar()); }
         if (it.price != null && it.price < MIN_PRICE) {
           if (log) console.log(`    precio sospechoso ($${it.price}) en "${it.raw}": queda "Consultar precio"`);
@@ -335,7 +400,7 @@ async function loadFisicos({ log = true, dolar = null, folderId = FOLDER_ID, fix
   return fixedPrices ? applyFixedPrices([...byId.values()]) : [...byId.values()];
 }
 
-module.exports = { loadFisicos, applyFixedPrices, getDolarBlue, usdToArs, USD_EXTRA, MIN_PRICE, cleanName, parseLines, parseListado, pdfLines, parseMoney };
+module.exports = { loadFisicos, applyFixedPrices, getDolarBlue, usdToArs, USD_EXTRA, MIN_PRICE, cleanName, parseLines, parseListado, parseTabla, pdfLines, parseMoney };
 
 if (require.main === module) {
   getDolarBlue().then(dolar => { console.log('Dólar blue:', dolar); return loadFisicos({ dolar }); }).then(list => {
