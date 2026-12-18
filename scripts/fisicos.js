@@ -342,10 +342,18 @@ const MIN_PRICE = 15000;
 
 // Precio fijo del local para todos los juegos usados de PS4 (pisa el del PDF, que no trae precio)
 const PRECIO_FIJO = [{ platform: 'PS4', condition: 'Usado', price: 40000 }];
+// Precios de respaldo (data/precios-respaldo.json, por id): solo para juegos cuyo PDF vino SIN precio
+// (ZG-1, 18/12/2026: el listado de usados de Switch llegó sin la columna "Final"). Nunca pisan un precio del PDF.
+function preciosRespaldo() {
+  try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'precios-respaldo.json'), 'utf8')).precios || {}; }
+  catch { return {}; }
+}
 function applyFixedPrices(list) {
+  const respaldo = preciosRespaldo();
   for (const p of list) {
     const rule = PRECIO_FIJO.find(r => r.platform === p.platform && r.condition === p.condition);
     if (rule) { p.price = rule.price; delete p.priceUsd; p.oldPrice = null; }
+    else if (p.price == null && respaldo[p.id]) p.price = respaldo[p.id];
   }
   return list;
 }

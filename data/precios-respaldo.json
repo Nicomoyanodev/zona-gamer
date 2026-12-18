@@ -1,0 +1,28 @@
+{
+  "motivo": "ZG-1 (Nicolas 18/12/2026): el listado de usados de Switch del 18/12 vino sin la columna Final; se usan los precios publicados el 18/12 06:44 hasta que suba el listado con precio. Solo se aplica si el PDF no trae precio.",
+  "desde": "2026-12-18T09:44:55Z",
+  "precios": {
+    "fisico-switch-animal-crossing-usado": 66066,
+    "fisico-switch-cars-4-usado": 65340,
+    "fisico-switch-cave-story-usado": 117648,
+    "fisico-switch-daemon-x-machina-usado": 124630,
+    "fisico-switch-dc-super-hero-girls-teen-power-usado": 117648,
+    "fisico-switch-disgaea-7-vows-of-the-virtueless-usado": 151250,
+    "fisico-switch-dragon-quest-usado": 151250,
+    "fisico-switch-fc-24-usado": 66066,
+    "fisico-switch-harvestella-usado": 151250,
+    "fisico-switch-kirby-forgotten-land-usado": 66066,
+    "fisico-switch-monster-hunter-generations-ultimate-usado": 117648,
+    "fisico-switch-nba-2k-playgrounds-2-usado": 24200,
+    "fisico-switch-labo-usado": 50000,
+    "fisico-switch-nintendo-switch-sports-usado": 66066,
+    "fisico-switch-pac-man-world-re-pac-usado": 66066,
+    "fisico-switch-puyo-puyo-tetris-usado": 151250,
+    "fisico-switch-sonic-forces-usado": 66066,
+    "fisico-switch-sonic-mania-usado": 66066,
+    "fisico-switch-new-super-mario-bros-u-deluxe-usado": 66066,
+    "fisico-switch-mario-kart-8-deluxe-usado": 66066,
+    "fisico-switch-the-legend-of-zelda-skyward-sword-hd-usado": 66066,
+    "fisico-switch-ys-origin-usado": 151250
+  }
+}
