@@ -12329,5 +12329,16 @@
   "url": "https://upload.wikimedia.org/wikipedia/en/9/99/Legend_of_Zelda_Skyward_Sword_boxart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "src": "wikipedia-en",
   "match": "The Legend of Zelda: Skyward Sword"
+ },
+ "Bundle Call Of Duty Black Ops & Black Ops 2": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/05/Call_of_Duty_Black_Ops_II_box_artwork.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Call of Duty: Black Ops II"
+ },
+ "The Sims 4 Bundle": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/library_600x900.jpg",
+  "src": "steam",
+  "match": "The Sims™ 4",
+  "loose": true
  }
 }
