@@ -12340,5 +12340,21 @@
   "src": "steam",
   "match": "The Sims™ 4",
   "loose": true
- }
+ },
+ "Call Of Duty Black Ops III": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311210/library_600x900.jpg",
+  "src": "steam",
+  "match": "Call of Duty®: Black Ops III"
+ },
+ "Need For Speed": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262540/library_600x900.jpg",
+  "src": "steam",
+  "match": "Need for Speed™"
+ },
+ "Assassins Creed IV Black Flag": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242050/library_600x900.jpg",
+  "src": "steam",
+  "match": "Assassin’s Creed® IV Black Flag™"
+ },
+ "Dragonball Xenoverse 2": null
 }
