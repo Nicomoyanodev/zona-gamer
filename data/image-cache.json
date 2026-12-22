@@ -12356,5 +12356,19 @@
   "src": "steam",
   "match": "Assassin’s Creed® IV Black Flag™"
  },
- "Dragonball Xenoverse 2": null
+ "Dragonball Xenoverse 2": null,
+ "Shadow Of War": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356190/library_600x900.jpg",
+  "src": "steam",
+  "match": "Middle-earth™: Shadow of War™"
+ },
+ "Call of Duty Black Ops III - Zombies Chronicles": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/b1/Black_Ops_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Call of Duty: Black Ops III"
+ },
+ "Lego Bundle": null,
+ "El Grinch 2 Salvando la Navidad": null,
+ "Assassin's Creed Triple Pack Black Flag, Unity, Syndicate": null,
+ "Moto Gp 15": null
 }
