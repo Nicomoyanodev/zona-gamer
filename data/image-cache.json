@@ -12370,5 +12370,58 @@
  "Lego Bundle": null,
  "El Grinch 2 Salvando la Navidad": null,
  "Assassin's Creed Triple Pack Black Flag, Unity, Syndicate": null,
- "Moto Gp 15": null
+ "Moto Gp 15": null,
+ "Hela of Mice & Magic": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/library_600x900.jpg",
+  "src": "steam",
+  "match": "Hela: of Mice & Magic"
+ },
+ "MLB 26": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/e/e6/MLBTheShow26Cover.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "MLB The Show 26"
+ },
+ "MY HERO ACADEMIA All’s Justice": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362050/e63898c933214573be0648eb652d327f893a0bdb/header.jpg?t=1796252449",
+  "src": "steam",
+  "match": "MY HERO ACADEMIA: All’s Justice",
+  "wide": true
+ },
+ "WWE 2K22": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/f/f8/WWE_2K22_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "WWE 2K22"
+ },
+ "Bob Esponja Titanes de la Marea": null,
+ "EXODUS": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230960/c7daff445142b7d24677b2e962bd84314da0b813/header.jpg?t=1797624577",
+  "src": "steam",
+  "match": "EXODUS",
+  "wide": true
+ },
+ "NBA 2k 19": null,
+ "Injustice 3": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/27ed8ef8e5dd1aca73fd737a9f7f3a73d7d6b5b1/header.jpg?t=1797015369",
+  "src": "steam",
+  "match": "Injustice™ 3",
+  "wide": true
+ },
+ "Lords of the Fallen II": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/a34e3c4d4088e71c7d2cdc5445dc950abd2521db/header.jpg?t=1797619666",
+  "src": "steam",
+  "match": "Lords of the Fallen II",
+  "wide": true
+ },
+ "Gears of War: Reloaded": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523720/2ba5d8203b18c38fb2d10b14e92a285a850f08ab/header.jpg?t=1757024702",
+  "src": "steam",
+  "match": "Gears of War: Reloaded",
+  "wide": true
+ },
+ "Spyro: A Realm Beyond": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245560/d2cee0772014e74c490a964cb2f22c1012adf9a2/header.jpg?t=1797900973",
+  "src": "steam",
+  "match": "Spyro™: A Realm Beyond",
+  "wide": true
+ }
 }
