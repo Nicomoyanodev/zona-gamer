@@ -12428,5 +12428,16 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rocket_League_coverart.jpg/500px-Rocket_League_coverart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "src": "wikipedia-en",
   "match": "Rocket League"
+ },
+ "Animal Crossing New Horizons": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/1f/Animal_Crossing_New_Horizons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Animal Crossing: New Horizons"
+ },
+ "The Legend Of Zelda: Ocarina Of Time NSW2": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/41/Legend_of_zelda_cover_%28with_cartridge%29_gold.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "The Legend of Zelda (video game)",
+  "loose": true
  }
 }
