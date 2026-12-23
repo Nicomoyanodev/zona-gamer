@@ -12423,5 +12423,10 @@
   "src": "steam",
   "match": "Spyro™: A Realm Beyond",
   "wide": true
+ },
+ "Rocket League": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rocket_League_coverart.jpg/500px-Rocket_League_coverart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "src": "wikipedia-en",
+  "match": "Rocket League"
  }
 }
