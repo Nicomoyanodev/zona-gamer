@@ -12439,5 +12439,33 @@
   "src": "wikipedia-en",
   "match": "The Legend of Zelda (video game)",
   "loose": true
- }
+ },
+ "Dark Souls 3": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/library_600x900.jpg",
+  "src": "steam",
+  "match": "DARK SOULS™ III"
+ },
+ "Mortal Kombat 10": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307780/library_600x900.jpg",
+  "src": "steam",
+  "match": "Mortal Kombat X"
+ },
+ "Guitar Hero Live": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/18/GHLiveboxart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Guitar Hero Live"
+ },
+ "Batman 3 LEGO Beyind Gotham": null,
+ "Valentino Rossi The Game": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438430/library_600x900.jpg",
+  "src": "steam",
+  "match": "Valentino Rossi The Game"
+ },
+ "Plants Vs Zombie Garden Warfare": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/5/5d/Garden_Warfare_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "src": "wikipedia-en",
+  "match": "Plants vs. Zombies: Garden Warfare"
+ },
+ "PES 2019 Dd": null,
+ "W2K17": null
 }
