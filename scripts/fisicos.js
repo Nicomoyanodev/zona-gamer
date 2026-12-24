@@ -146,6 +146,7 @@ function parseLines(lines, { platform, condition, file }) {
   const items = [];
   let cols = { stock: 424 };          // posición x de cada columna (por defecto, el formato sin precios)
   let name = [], stock = null, price = null, currency = 'ARS';
+  let sinStock = false;               // el encabezado no trae columna de stock ni de precio
   const isHeader = t => /Zona Gamer S\.A\.S|Av Duartes|Listado de Precios|Powered by|^(?:Page|P[aá]gina|P[aá]g\.?)?\s*\d+\s*\/\s*\d+$/i.test(t);
 
   // A qué columna numérica pertenece una celda: la de encabezado más cercana en x
@@ -172,6 +173,9 @@ function parseLines(lines, { platform, condition, file }) {
         else if (/al[ií]cuota|iva/i.test(c.s)) cols.iva = c.x;
         else if (/precio|final|p\.?\s?venta|importe|valor|contado|efectivo|lista/i.test(c.s) && cols.precio == null) cols.precio = c.x;
       }
+      // 24/12/2026: el listado de PS4 usados del 23/12 vino solo con "Producto" (sin Stock ni Final).
+      // Sin columna de stock, cada juego del listado cuenta como disponible (stock 1).
+      sinStock = cols.stock == null && cols.precio == null;
       if (cols.stock == null) cols.stock = 424;
       continue;
     }
@@ -179,6 +183,7 @@ function parseLines(lines, { platform, condition, file }) {
     // Línea de categoría: "SONY - JUEGOS PS4 NUEVOS", "SONY - Juego Usado Ps3" o, desde el 18/11/2026,
     // sin la marca: "JUEGOS PS5 NUEVOS". Nunca trae números (un producto sí: stock y precio).
     if (/^(?:[A-Z0-9ÁÉÍÓÚÑ ]+\s-\s*)?JUEGOS?\b/i.test(text) && !row.some(c => isNumberish(c.s))) {
+      if (name.length && stock == null && sinStock) stock = 1;
       if (name.length && stock > 0) {
         const raw = name.join(' ');
         const plat = /\b3DS\b/i.test(raw) ? '3DS' : platform;
