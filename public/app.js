@@ -118,6 +118,7 @@
     let tag = '';
     if (p.soldOut) tag = '<span class="tag out">AGOTADO</span>';
     else if (p.type === 'preventa') tag = '<span class="tag pre">PREVENTA</span>';
+    else if (p.type === 'mejora') tag = '<span class="tag pre">SOLO MEJORA</span>';
     else if (p.oldPrice) tag = `<span class="tag">-${Math.round((1 - p.price / p.oldPrice) * 100)}%</span>`;
     else if (p.category === 'fisicos' && p.stock === 1) tag = '<span class="tag last">ÚLTIMA UNIDAD</span>';
     else if (p.isNew) tag = '<span class="tag new">NUEVO</span>';
@@ -341,7 +342,8 @@
     if (p.retro) extra += `<div class="info"><p><b>Retro:</b> título de la línea Retro que ofrece Sony en la tienda de PlayStation.</p></div>`;
     if (p.category === 'retro') extra += `<div class="info"><p><b>Compra mínima: 10 cartuchos</b> (podés combinar distintos títulos).</p></div>`;
     if (p.category === 'fisicos') extra += `<div class="info"><p><b>Juego físico ${p.condition.toLowerCase()}.</b> Lo retirás en el local (${esc(SUC.retiro)}). ${p.price == null ? 'Consultanos el precio por WhatsApp y te lo reservamos.' : 'Pedilo por WhatsApp y te lo reservamos.'}</p></div>`;
-    if (p.type === 'preventa') extra += `<div class="info"><p><b>Preventa:</b> lo reservás ahora y lo recibís el día del lanzamiento.</p></div>`;
+    if (p.type === 'mejora') extra += `<div class="info"><p><b>Esto no es el juego.</b> Es solo la mejora de edición: necesitás tener el juego base en la misma cuenta. Si no lo tenés, buscá el juego o su edición completa.</p></div>`;
+    if (p.type === 'preventa') extra +=`<div class="info"><p><b>Preventa:</b> lo reservás ahora y lo recibís el día del lanzamiento.</p></div>`;
     if (p.includes?.length) extra += `<p><b>Incluye ${p.includes.length} juegos:</b></p><ul class="includes">${p.includes.map(i => `<li>${esc(i)}</li>`).join('')}</ul>${(p.notes || []).map(n => `<p class="muted">${esc(n)}</p>`).join('')}`;
     const vid = videoFor(p);
     if (vid) extra += `<div class="detail-video"><p><b>Ver cómo se canjea:</b></p>${ytButton(ytId(vid.youtube), vid.titulo)}</div>`;

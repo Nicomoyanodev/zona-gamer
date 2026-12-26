@@ -38,6 +38,7 @@ function relaxedKey(q) {
 // Saca del nombre todo lo que no ayuda a buscar la portada
 function searchKey(name) {
   let s = name
+    .replace(/^MEJORA\s*·\s*/i, '')
     .replace(/[™®©]/g, '')
     .replace(/\((?:español|ingles|inglés|japones|latam|global|usa|[^)]*en 1)\)/gi, '')
     .replace(/\b(PS[2-5]|PS-?[345]|PlayStation\s?[345])\b/gi, '')

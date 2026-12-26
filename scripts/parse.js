@@ -319,6 +319,16 @@ function dedupe(items) {
   return items;
 }
 
+// Las «Upgrade» del proveedor no son el juego: solo pasan una edición a otra y
+// piden tener el juego base. Como el nombre se corta en la tarjeta, la palabra
+// MEJORA va adelante, y la ficha y la etiqueta lo explican.
+const MEJORA = /\b(upgrade|actualizaci[oó]n de edici[oó]n)\b/i;
+function marcarMejora(p) {
+  if (!MEJORA.test(p.name) || p.category === 'fisicos') return p;
+  const base = p.name.replace(/[™®]/g, '').replace(MEJORA, '').replace(/\s{2,}/g, ' ').trim();
+  return { ...p, name: `MEJORA · ${base}`, type: 'mejora' };
+}
+
 function parseWorkbook(file) {
   const wb = XLSX.readFile(file, { cellStyles: true });
   const codigos = parseCodigos(wb);
@@ -331,7 +341,7 @@ function parseWorkbook(file) {
     ...codigos.items,
     ...parseAccesorios(wb),
     ...parseSega(wb),
-  ]);
+  ]).map(marcarMejora);
   const promos = [
     parsePromo(wb, '2X1 PS5', { platform: 'PS5', pick: 2, label: '2 juegos PS5 a elección' }),
     parsePromo(wb, 'PS4 3X1 $35', { platform: 'PS4', pick: 3, label: '3 juegos PS4 a elección' }),
